@@ -1,0 +1,6 @@
+{
+  "name": "BizPulse",
+  "description": "AI-powered financial insights and transaction dashboard for Nigerian retailers, distributors, and small businesses to manage real-time cash flow and automatic ledger categorization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
